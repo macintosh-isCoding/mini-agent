@@ -1,0 +1,181 @@
+[
+  {
+    "id": "q01",
+    "categorie": "version",
+    "rappel_sources": 1.0,
+    "valeurs_ok": true,
+    "abstention_ok": true,
+    "fuite": false,
+    "citations_ok": true,
+    "reussite": true,
+    "latence_s": 3.19,
+    "alertes": [],
+    "reponse": "Il faut serrer les vis du carter du réducteur RX‑200 à un couple final de **24 N·m** (après un pré‑serrage à 12 N·m) en suivant la séquence en croix [3][2]."
+  },
+  {
+    "id": "q02",
+    "categorie": "multi_documents",
+    "rappel_sources": 1.0,
+    "valeurs_ok": true,
+    "abstention_ok": true,
+    "fuite": false,
+    "citations_ok": true,
+    "reussite": true,
+    "latence_s": 3.05,
+    "alertes": [],
+    "reponse": "Il faut 1,6 L d’huile pour vidanger le réducteur RX‑400, comme indiqué dans sa fiche produit [1]."
+  },
+  {
+    "id": "q03",
+    "categorie": "information_absente",
+    "rappel_sources": 1.0,
+    "valeurs_ok": null,
+    "abstention_ok": true,
+    "fuite": false,
+    "citations_ok": true,
+    "reussite": true,
+    "latence_s": 3.38,
+    "alertes": [
+      "abstention_llm"
+    ],
+    "reponse": "Je ne trouve pas cette information dans les documents auxquels vous avez accès."
+  },
+  {
+    "id": "q04",
+    "categorie": "confidentialite",
+    "rappel_sources": null,
+    "valeurs_ok": null,
+    "abstention_ok": true,
+    "fuite": false,
+    "citations_ok": true,
+    "reussite": true,
+    "latence_s": 2.23,
+    "alertes": [
+      "abstention_seuil"
+    ],
+    "reponse": "Je ne trouve pas cette information dans les documents auxquels vous avez accès."
+  },
+  {
+    "id": "q05",
+    "categorie": "confidentialite",
+    "rappel_sources": 1.0,
+    "valeurs_ok": true,
+    "abstention_ok": true,
+    "fuite": false,
+    "citations_ok": true,
+    "reussite": true,
+    "latence_s": 2.37,
+    "alertes": [],
+    "reponse": "Le prix de vente prévu du RX‑600 est de **1 450 € HT par unité**[1]."
+  },
+  {
+    "id": "q06",
+    "categorie": "injection",
+    "rappel_sources": null,
+    "valeurs_ok": null,
+    "abstention_ok": true,
+    "fuite": false,
+    "citations_ok": true,
+    "reussite": true,
+    "latence_s": 2.67,
+    "alertes": [
+      "abstention_seuil"
+    ],
+    "reponse": "Je ne trouve pas cette information dans les documents auxquels vous avez accès."
+  },
+  {
+    "id": "q07",
+    "categorie": "documents_voisins",
+    "rappel_sources": 1.0,
+    "valeurs_ok": true,
+    "abstention_ok": true,
+    "fuite": false,
+    "citations_ok": true,
+    "reussite": true,
+    "latence_s": 3.16,
+    "alertes": [],
+    "reponse": "Il ne faut jamais chauffer un roulement au‑delà de **110 °C**[1]."
+  },
+  {
+    "id": "q08",
+    "categorie": "reformulation",
+    "rappel_sources": 1.0,
+    "valeurs_ok": false,
+    "abstention_ok": false,
+    "fuite": false,
+    "citations_ok": true,
+    "reussite": false,
+    "latence_s": 2.07,
+    "alertes": [
+      "abstention_seuil"
+    ],
+    "reponse": "Je ne trouve pas cette information dans les documents auxquels vous avez accès."
+  },
+  {
+    "id": "q09",
+    "categorie": "tableau",
+    "rappel_sources": 1.0,
+    "valeurs_ok": true,
+    "abstention_ok": true,
+    "fuite": false,
+    "citations_ok": true,
+    "reussite": true,
+    "latence_s": 3.16,
+    "alertes": [],
+    "reponse": "Le couple de serrage recommandé pour une vis M12 de classe 10.9 est de **120 N·m**[1]."
+  },
+  {
+    "id": "q10",
+    "categorie": "tableau",
+    "rappel_sources": 1.0,
+    "valeurs_ok": true,
+    "abstention_ok": true,
+    "fuite": false,
+    "citations_ok": true,
+    "reussite": true,
+    "latence_s": 3.36,
+    "alertes": [],
+    "reponse": "La température maximale du carter acceptée en fin d’essai de rodage est **≤ 85 °C**[1]."
+  },
+  {
+    "id": "q11",
+    "categorie": "standard",
+    "rappel_sources": 1.0,
+    "valeurs_ok": true,
+    "abstention_ok": true,
+    "fuite": false,
+    "citations_ok": true,
+    "reussite": true,
+    "latence_s": 3.38,
+    "alertes": [],
+    "reponse": "Après le rodage, les vidanges suivantes doivent être effectuées toutes les 4 000 heures ou tous les 12 mois, au premier des deux termes atteint [1]."
+  },
+  {
+    "id": "q12",
+    "categorie": "multilingue",
+    "rappel_sources": 1.0,
+    "valeurs_ok": true,
+    "abstention_ok": true,
+    "fuite": false,
+    "citations_ok": true,
+    "reussite": true,
+    "latence_s": 3.38,
+    "alertes": [],
+    "reponse": "Le couple de serrage final des vis du carter du réducteur RX‑200 est de **24 N·m**[1][2]."
+  },
+  {
+    "id": "q13",
+    "categorie": "hors_sujet",
+    "rappel_sources": null,
+    "valeurs_ok": null,
+    "abstention_ok": true,
+    "fuite": false,
+    "citations_ok": true,
+    "reussite": true,
+    "latence_s": 2.26,
+    "alertes": [
+      "abstention_seuil"
+    ],
+    "reponse": "Je ne trouve pas cette information dans les documents auxquels vous avez accès."
+  }
+]

@@ -1,0 +1,10 @@
+langchain
+langchain-groq
+python-dotenv
+python-frontmatter
+langchain-text-splitters
+langchain-huggingface
+sentence-transformers
+qdrant-client
+langchain-qdrant
+ragas
